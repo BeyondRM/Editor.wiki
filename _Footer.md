@@ -1,0 +1,1 @@
+Code and content for BeyondRM, &copy; circa 2014 to present; contributors agree to the use of their art assets, code, and general logic being used in the development, production, and release of BeyondRM as a whole, without reservation.
